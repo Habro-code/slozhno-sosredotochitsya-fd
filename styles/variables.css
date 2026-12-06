@@ -1,4 +1,11 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+:root{
+  --background-img: url('/images/cover-image-dark.png');
+  --background-color: #000028;
+
+  --color-accent: #FF0070;
+  --color-accent-text: #FF0070;
+  --color-header-title: #DB00FF;
+  --color-text-title-decor: #353430;
+  --color-text-main-description: #F1B2CE;
+  --color-footer-shadow: #FF0070;
+}

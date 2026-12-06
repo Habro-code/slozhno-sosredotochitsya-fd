@@ -1,5 +1,276 @@
-/* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
-
 .page {
-  /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  max-width: 1440px;
+  margin: auto;
+  background-color: var(--background-color);
+  background-image: var(--background-img);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.header {
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr min-content 1fr;
+  height: 100vh;
+  padding: 10px;
+}
+
+.header__rec {
+  position: absolute;
+  top: 10px;
+  right: 19px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-accent);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 25px;
+  text-transform: uppercase;
+}
+
+.header__rec::after {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  box-shadow: 0 0 4px 2px;
+  background-color: var(--color-accent);
+}
+
+.header__theme-menu {
+  justify-self: end;
+  align-self: center;
+}
+
+.header__theme-menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.header__theme-menu-button {
+  width: 70px;
+  height: 26px;
+  border: none;
+  color: var(--color-accent-text);
+  font-weight: 400;
+  text-transform: lowercase;
+  background: none;
+  size: 18px;
+}
+
+.header__theme-menu-button:hover {
+  border: solid 1px color-mix(in srgb, var(--color-accent-text) 40%, transparent);
+}
+
+.header__theme-menu-button:focus-visible {
+  border-bottom: solid 1px var(--color-accent-text);
+  outline: none;
+}
+
+.header__theme-menu-button_active {
+  border: solid 1px var(--color-accent-text);
+  cursor: default;
+}
+
+.header__title {
+  justify-self: start;
+  align-self: center;
+  color: var(--color-header-title);
+  font-weight: bold;
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 82.5%;
+  text-shadow: 4px 4px 0 var(--color-accent);
+}
+
+.header__description {
+  justify-self: end;
+  align-self: center;
+  max-width: 364px;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  margin-top: 40px;
+  padding: 0 10px;
+}
+
+.main__title-name {
+  color: var(--color-accent-text);
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 23.4px;
+}
+
+.main__title {
+  margin: 20px 0 10px;
+}
+
+.main__description {
+  color: var(--color-text-main-description);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 23.4px;
+}
+
+.main__gallery {
+  margin-bottom: 40px;
+}
+
+.main__gallery-title {
+  margin-bottom: 10px;
+}
+
+.main__gallery-images {
+  display: grid;
+  gap: 10px;
+}
+
+.main__gallery-img {
+  width: 100%;
+}
+
+.footer {
+  position: relative;
+  display: grid;
+  height: 100vh;
+}
+
+.footer__title {
+  justify-self: center;
+  align-self: center;
+  color: var(--color-header-title);
+  font-weight: bold;
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 82.5%;
+  text-shadow: 2px 2px 0 var(--color-footer-shadow);
+}
+
+@media (width >= 768px) {
+  .header {
+    padding: 20px 20px 20px 0;
+  }
+
+  .header__rec {
+    top: 20px;
+    right: 29px;
+  }
+
+  .header__title {
+    font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  }
+
+  .main {
+    gap: 60px;
+    padding: 0 20px;
+  }
+
+  .main__section-text {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    column-gap: 20px;
+  }
+
+  .main__title-name {
+    grid-column: 1;
+    max-width: 236px;
+    margin-top: 20px;
+  }
+
+  .main__title,
+  .main__description {
+    grid-column: 2;
+    line-height: 23.4px;
+  }
+
+  .custom-section {
+    display: block;
+  }
+
+  .main__gallery {
+    margin-top: 20px;
+    margin-bottom: 60px;
+  }
+
+  .main__gallery-title {
+    margin-bottom: 20px;
+  }
+
+  .main__gallery-images {
+    grid-template-columns: repeat(3, minmax(1fr));
+    grid-template-rows: repeat(3, minmax(1fr));
+    grid-template-areas:
+      "sunset sunset ice-cream"
+      "tape   books  ice-cream"
+      "tape   street street   ";
+    gap: 20px;
+  }
+
+  .main__gallery-img:nth-child(1) {
+    grid-area: sunset;
+  }
+
+  .main__gallery-img:nth-child(2) {
+    grid-area: ice-cream;
+  }
+
+  .main__gallery-img:nth-child(3) {
+    grid-area: tape;
+  }
+
+  .main__gallery-img:nth-child(4) {
+    grid-area: books;
+  }
+
+  .main__gallery-img:nth-child(5) {
+    grid-area: street;
+  }
+
+  .main__gallery-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .footer__title {
+    font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  }
+}
+
+@media (width >= 1024px) {
+  .header__theme-menu {
+    justify-self: center;
+    align-self: self-start;
+    margin-left: 20px;
+  }
+
+  .header__theme-menu-list {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .header__description {
+    max-width: 491px;
+  }
+
+  .main__section-text {
+    column-gap: 10px;
+  }
+
+  .main__title-name {
+    max-width: 315px;
+  }
+
+  .custom-section ul{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
 }
