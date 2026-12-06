@@ -1,11 +1,11 @@
-:root{
-  --background-img: url('/images/cover-image-dark.png');
+:root {
+  --background-img: url("/images/cover-image-dark.png");
   --background-color: #000028;
 
-  --color-accent: #FF0070;
-  --color-accent-text: #FF0070;
-  --color-header-title: #DB00FF;
+  --color-accent: #ff0070;
+  --color-accent-text: #ff0070;
+  --color-header-title: #db00ff;
   --color-text-title-decor: #353430;
-  --color-text-main-description: #F1B2CE;
-  --color-footer-shadow: #FF0070;
+  --color-text-main-description: #f1b2ce;
+  --color-footer-shadow: #ff0070;
 }

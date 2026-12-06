@@ -17,10 +17,10 @@
   --color-header-title: #ffc2e6;
   --color-text-title-decor: #000028;
   --color-text-main-description: #353430;
-  --color-footer-shadow: #FF0070;
+  --color-footer-shadow: #ff0070;
 }
 
-:root.theme-light .header__rec{
+:root.theme-light .header__rec {
   display: none;
 }
 
@@ -36,7 +36,7 @@
     --color-text-main-description: #353430;
   }
 
-  :root.theme-auto .header__rec{
-  display: none;
-}
+  :root.theme-auto .header__rec {
+    display: none;
+  }
 }
