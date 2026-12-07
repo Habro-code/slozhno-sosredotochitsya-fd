@@ -6,7 +6,7 @@
 
 body {
   margin: 0 auto;
-  font-family: "IBM Plex mono";
+  font-family: "IBM Plex mono", sans-serif;
   min-inline-size: 375px;
   max-inline-size: 1440px;
 }
@@ -48,7 +48,7 @@ a {
 }
 
 a:hover {
-  text-decoration: underline;
+  border-bottom: solid 1px var(--color-text-main-description);
 }
 
 a:focus-visible {
@@ -78,7 +78,7 @@ a:focus-visible {
 }
 
 .title-decor {
-  color: var(--color-text-title-decor);
+  color: var(--color-header-descripson);
   font-weight: bold;
   font-size: 18px;
   line-height: 23.4px;

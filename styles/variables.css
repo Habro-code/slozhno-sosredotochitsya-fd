@@ -1,5 +1,5 @@
 :root {
-  --background-img: url("/images/cover-image-dark.png");
+  --background-img: url("../images/cover-image-dark.png");
   --background-color: #000028;
 
   --color-accent: #ff0070;
@@ -8,4 +8,5 @@
   --color-text-title-decor: #353430;
   --color-text-main-description: #f1b2ce;
   --color-footer-shadow: #ff0070;
+  --color-header-descripson: #000028;
 }
